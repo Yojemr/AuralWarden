@@ -34,7 +34,7 @@ cuda = [
 ]
 diarization = [
   "sherpa-onnx>=1.12,<2",
-  "sherpa-onnx-bin>=1.12,<2; sys_platform == 'win32'",
+  "sherpa-onnx-bin>=1.12,<3; sys_platform == 'win32'",
 ]
 ui = [
   "PySide6>=6.8,<7",
@@ -48,7 +48,7 @@ desktop-cpu = [
   "pycaw>=20251023,<20270000; sys_platform == 'win32'",
   "faster-whisper>=1.1,<2",
   "sherpa-onnx>=1.12,<2",
-  "sherpa-onnx-bin>=1.12,<2; sys_platform == 'win32'",
+  "sherpa-onnx-bin>=1.12,<3; sys_platform == 'win32'",
   "PySide6>=6.8,<7",
   "QtAwesome>=1.3,<2",
 ]
@@ -65,7 +65,7 @@ all = [
   "faster-whisper>=1.1,<2",
   "nvidia-cublas-cu12>=12,<13; sys_platform == 'win32'",
   "sherpa-onnx>=1.12,<2",
-  "sherpa-onnx-bin>=1.12,<2; sys_platform == 'win32'",
+  "sherpa-onnx-bin>=1.12,<3; sys_platform == 'win32'",
   "PySide6>=6.8,<7",
   "QtAwesome>=1.3,<2",
   "pytest>=8,<10",
